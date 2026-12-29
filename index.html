@@ -363,12 +363,16 @@
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .proj-card {
       position: relative; overflow: hidden;
-      background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--navy-2); border-radius: var(--radius);
-      padding: 26px; box-shadow: var(--shadow); transition: 0.16s ease;
+      background: #fff; border: 1px solid var(--line); border-top: 0; border-radius: var(--radius);
+      padding: 29px 26px 26px; box-shadow: var(--shadow); transition: 0.16s ease;
+    }
+    .proj-card::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: var(--navy-2); pointer-events: none; z-index: 0;
     }
     .proj-card > :not(.proj-watermark) { position: relative; z-index: 1; }
     .proj-watermark {
-      position: absolute; right: 12px; bottom: 4px; z-index: 0;
+      position: absolute; right: 12px; bottom: 12px; z-index: 0;
       font-size: 36px; font-weight: 800; line-height: 1; letter-spacing: -0.03em;
       color: var(--navy); opacity: 0.06;
       pointer-events: none; user-select: none; -webkit-user-select: none; white-space: nowrap;
@@ -397,7 +401,7 @@
     .track-marquee:hover .track-track { animation-play-state: paused; }
     @keyframes trackLeft { from { transform: translateX(0); } to { transform: translateX(-33.3333%); } }
     @keyframes trackRight { from { transform: translateX(-33.3333%); } to { transform: translateX(0); } }
-    .track-set .proj-card { flex: 0 0 272px; width: 272px; padding: 18px 20px; border-radius: 16px; }
+    .track-set .proj-card { flex: 0 0 272px; width: 272px; padding: 21px 20px 18px; border-radius: 16px; }
     .track-set .proj-card h3 { font-size: 16.5px; margin-bottom: 8px; }
     .track-set .proj-meta { display: flex; flex-direction: column; gap: 3px; font-size: 13px; color: var(--muted); }
     .cap-head { margin-top: 44px; padding-top: 32px; border-top: 1px dashed var(--line); }
@@ -414,7 +418,7 @@
     .cap-img { background: #F5F8FF; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; overflow: hidden; }
     .cap-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .cap-label { padding: 12px 10px 14px; font-size: 13.5px; font-weight: 700; color: var(--ink); line-height: 1.38; letter-spacing: -0.02em; }
-    .track-grid .proj-card { padding: 18px 20px; border-radius: 16px; }
+    .track-grid .proj-card { padding: 21px 20px 18px; border-radius: 16px; }
     .track-grid .proj-card h3 { font-size: 16.5px; margin-bottom: 8px; }
     .track-grid .proj-meta { display: flex; flex-direction: column; gap: 3px; font-size: 13px; color: var(--muted); }
     .proj-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.015em; }
@@ -626,8 +630,8 @@
         padding: 8px 6px 26px; margin: -8px -6px -14px; scrollbar-width: none;
       }
       .track-grid::-webkit-scrollbar { display: none; }
-      .track-grid .proj-card { flex: 0 0 70%; scroll-snap-align: start; padding: 16px 18px; }
-      .track-grid .proj-watermark { font-size: 32px; right: 10px; bottom: 3px; }
+      .track-grid .proj-card { flex: 0 0 70%; scroll-snap-align: start; padding: 19px 18px 16px; }
+      .track-grid .proj-watermark { font-size: 32px; right: 10px; bottom: 11px; }
       .track-grid .proj-card h3 { font-size: 15.5px; margin-bottom: 6px; }
       .track-grid .proj-meta { font-size: 12.5px; }
     }
@@ -806,7 +810,7 @@
           <span>유형 · <b>ODA | 컨소시엄</b></span>
           <span>규모 · <b>약 7억 원</b> (2024~2026)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">현지화</span><span class="proj-chip">지속가능성</span></div>
+        <div class="proj-chips"><span class="proj-chip">해외 실증</span><span class="proj-chip">현지 파트너</span></div>
       </div>
 
       <div class="proj-card">
@@ -816,7 +820,7 @@
           <span>유형 · <b>ODA | 컨소시엄</b></span>
           <span>규모 · <b>5억 원</b> (2025~2027)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">현지화</span><span class="proj-chip">지속가능성</span></div>
+        <div class="proj-chips"><span class="proj-chip">해외 실증</span><span class="proj-chip">현지 파트너</span></div>
       </div>
 
       <div class="proj-card">
@@ -826,7 +830,7 @@
           <span>유형 · <b>R&amp;D | 대형 컨소시엄</b></span>
           <span>규모 · <b>65억 원</b> (2026~2028)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">기술성</span><span class="proj-chip">정량지표</span></div>
+        <div class="proj-chips"><span class="proj-chip">공동 개발</span><span class="proj-chip">기술 고도화</span></div>
       </div>
 
       <div class="proj-card">
@@ -836,7 +840,7 @@
           <span>유형 · <b>R&amp;D | 컨소시엄</b></span>
           <span>규모 · <b>7.5억 원</b> (2021~2023)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">기술성</span><span class="proj-chip">정량지표</span></div>
+        <div class="proj-chips"><span class="proj-chip">공동 개발</span><span class="proj-chip">기술 고도화</span></div>
       </div>
 
       <div class="proj-card">
@@ -846,7 +850,7 @@
           <span>유형 · <b>사업화 | 협업 과제</b></span>
           <span>규모 · <b>약 1억 원</b> (2023~2024)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">협업구조</span><span class="proj-chip">PoC</span></div>
+        <div class="proj-chips"><span class="proj-chip">대기업 협업</span><span class="proj-chip">PoC</span></div>
       </div>
 
       <div class="proj-card">
@@ -856,7 +860,7 @@
           <span>유형 · <b>바우처 | 컨소시엄</b></span>
           <span>규모 · <b>약 2.4억 원</b> (2026)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">시장성</span><span class="proj-chip">수익모델</span></div>
+        <div class="proj-chips"><span class="proj-chip">수요·공급 연계</span><span class="proj-chip">사업화</span></div>
       </div>
 
       <div class="proj-card">
@@ -866,7 +870,7 @@
           <span>유형 · <b>사업화 | 단독</b></span>
           <span>규모 · <b>2억 원</b> (2023)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">시장성</span><span class="proj-chip">수익모델</span></div>
+        <div class="proj-chips"><span class="proj-chip">초기 사업화</span><span class="proj-chip">시장 검증</span></div>
       </div>
 
       <div class="proj-card">
@@ -876,7 +880,7 @@
           <span>유형 · <b>R&amp;D | 단독</b></span>
           <span>규모 · <b>1.6억 원</b> (2024~2025)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">기술성</span><span class="proj-chip">정량지표</span></div>
+        <div class="proj-chips"><span class="proj-chip">글로벌 진출</span><span class="proj-chip">기술 고도화</span></div>
       </div>
 
       <div class="proj-card">
@@ -886,7 +890,7 @@
           <span>유형 · <b>IP-R&amp;D | 컨소시엄</b></span>
           <span>규모 · <b>약 1.7억 원</b> (2024)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">기술성</span><span class="proj-chip">정량지표</span></div>
+        <div class="proj-chips"><span class="proj-chip">특허 전략</span><span class="proj-chip">디자인 융합</span></div>
       </div>
     </div>
 
