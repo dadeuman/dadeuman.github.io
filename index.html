@@ -270,14 +270,16 @@
       color: var(--blue-deep); font-size: 13px; font-weight: 700; margin-bottom: 14px;
     }
     .eb-inline {
-      display: inline-flex; align-items: center; flex-wrap: wrap; gap: 3px 7px;
-      margin-top: 14px; font-size: 13px; font-weight: 600; color: var(--muted);
-      letter-spacing: -0.015em;
+      display: inline-flex; align-items: center; flex-wrap: wrap; gap: 3px 8px;
+      margin-top: 14px; font-size: 15.5px; font-weight: 700; color: var(--ink-2);
+      letter-spacing: -0.02em; line-height: 1.5;
     }
     .eb-inline b {
       color: var(--blue-dark); font-weight: 800; font-variant-numeric: tabular-nums;
       letter-spacing: 0.01em;
     }
+    .eb-inline-time { white-space: normal; }
+    .eb-inline-time b { font-size: 1.05em; }
     .eb-dot {
       width: 7px; height: 7px; border-radius: 50%; background: var(--blue);
       box-shadow: 0 0 0 3px rgba(62,111,240,.16);
@@ -491,12 +493,12 @@
 
     /* Pricing */
     .eb-price-row {
-      display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+      display: flex; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 10px;
       margin: -18px 0 26px;
     }
     .eb-price-deadline {
       display: inline-flex; align-items: center; gap: 6px;
-      color: var(--navy); font-size: 14px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap;
+      color: var(--navy); font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap;
     }
     .eb-price-row .eb-cd { margin-top: 0; }
     .eb-cond-note { font-size: 13.5px; font-weight: 700; color: #7B97CC; letter-spacing: -0.02em; }
@@ -662,7 +664,8 @@
       .eb-cd-lbl { font-size: 8.5px; letter-spacing: 0.1em; }
       .eb-cd-sep { height: 34px; font-size: 15px; }
       .eb-cd-closed { font-size: 13.5px; }
-      .eb-inline { font-size: 12.5px; letter-spacing: -0.02em; }
+      .eb-inline { font-size: 14.5px; letter-spacing: -0.025em; gap: 2px 7px; }
+      .eb-price-row { gap: 8px; }
       .eb-cond-note { font-size: 13px; }
       .sec-title { font-size: 23px; letter-spacing: -0.035em; }
       .sec-desc { font-size: 14.5px; letter-spacing: -0.025em; }
@@ -744,15 +747,10 @@
         <a href="#pricing" class="btn btn-primary">얼리버드 가격 보기</a>
         <a href="#track" class="btn btn-ghost">실제 수행 이력 보기</a>
       </div>
-      <div class="eb-inline"><span class="eb-dot"></span><span>오픈 얼리버드 마감까지</span></div>
-      <div class="eb-cd" id="eb-cd-hero" role="timer" aria-label="얼리버드 마감까지 남은 시간">
-        <div class="eb-cd-unit"><span class="eb-cd-num" data-cd="d">00</span><span class="eb-cd-lbl">DAY</span></div>
-        <span class="eb-cd-sep" aria-hidden="true">:</span>
-        <div class="eb-cd-unit"><span class="eb-cd-num" data-cd="h">00</span><span class="eb-cd-lbl">HR</span></div>
-        <span class="eb-cd-sep" aria-hidden="true">:</span>
-        <div class="eb-cd-unit"><span class="eb-cd-num" data-cd="m">00</span><span class="eb-cd-lbl">MIN</span></div>
-        <span class="eb-cd-sep" aria-hidden="true">:</span>
-        <div class="eb-cd-unit"><span class="eb-cd-num" data-cd="s">00</span><span class="eb-cd-lbl">SEC</span></div>
+      <div class="eb-inline eb-cd-inline" id="eb-cd-hero" role="timer" aria-label="얼리버드 마감까지 남은 시간">
+        <span class="eb-dot" aria-hidden="true"></span>
+        <span>오픈 얼리버드 마감까지</span>
+        <span class="eb-inline-time"><b data-cd="d">00</b>일 <b data-cd="h">00</b>시간 <b data-cd="m">00</b>분 <b data-cd="s">00</b>초</span>
       </div>
       <div class="hero-meta">
         <span>✓ Zoom 비대면 &amp; 서울 대면 가능</span>
@@ -1267,10 +1265,10 @@
     });
   })();
 
-  // 실시간 얼리버드 마감 카운트다운 (2027-01-31 23:59:59 KST) — 네이비 박스 + DAY/HR/MIN/SEC
+  // 실시간 얼리버드 마감 카운트다운 (2027-01-31 23:59:59 KST) — 히어로 인라인 텍스트 + 가격 네이비 박스
   (function() {
     const DEADLINE = new Date("2027-01-31T23:59:59+09:00").getTime();
-    const boxes = document.querySelectorAll(".eb-cd");
+    const boxes = document.querySelectorAll(".eb-cd, .eb-cd-inline");
     if (!boxes.length) return;
     let timer = null;
     function pad(n) { return String(n).padStart(2, "0"); }
@@ -1281,7 +1279,11 @@
     function closeBox(box) {
       if (box.classList.contains("is-closed")) return;
       box.classList.add("is-closed");
-      box.innerHTML = '<span class="eb-cd-closed">얼리버드 마감 (정가 운영 중)</span>';
+      if (box.classList.contains("eb-cd-inline")) {
+        box.innerHTML = '<span class="eb-dot" aria-hidden="true"></span><span>얼리버드 마감 (정가 운영 중)</span>';
+      } else {
+        box.innerHTML = '<span class="eb-cd-closed">얼리버드 마감 (정가 운영 중)</span>';
+      }
     }
     function tick() {
       const diff = DEADLINE - Date.now();
