@@ -7,10 +7,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=2" />
-  <link rel="shortcut icon" href="favicon.ico?v=2" />
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=2" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=3" />
+  <link rel="shortcut icon" href="favicon.ico?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=3" />
   <meta name="description" content="누적 약 18억 원 수주 · 정부지원사업 20건+ 기획·운영 실무자가 직접 돕는 예비창업패키지·초기창업패키지(모두의 창업) 1:1 컨설팅." />
   <style>
     @font-face {
@@ -40,20 +40,22 @@
     }
 
     :root {
-      --blue: #1E3560;
-      --blue-deep: #18294A;
-      --blue-dark: #2B4470;
-      --blue-soft: #F0F3F8;
-      --blue-line: #DCE3EE;
-      --blue-glow: rgba(24, 41, 74, 0.22);
+      --blue: #3E6FF0;
+      --blue-deep: #3664E0;
+      --blue-dark: #2548B8;
+      --blue-soft: #EEF3FF;
+      --blue-line: #D6E2FF;
+      --blue-glow: rgba(62, 111, 240, 0.28);
+      --navy: #264073;
+      --navy-2: #2E4B85;
       --ink: #111827;
       --ink-2: #374151;
       --muted: #6B7280;
-      --bg: #F8F9FC;
+      --bg: #F8FAFF;
       --surface: #FFFFFF;
-      --line: #E6EBF2;
-      --shadow: 0 12px 34px rgba(24, 41, 74, 0.08);
-      --shadow-lg: 0 20px 50px rgba(24, 41, 74, 0.12);
+      --line: #E6EDFB;
+      --shadow: 0 12px 34px rgba(62, 111, 240, 0.08);
+      --shadow-lg: 0 20px 50px rgba(62, 111, 240, 0.12);
       --radius: 20px;
       --font: 'Freesentation', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-logo: 'IBM Plex Sans KR', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -65,8 +67,8 @@
       font-family: var(--font);
       color: var(--ink);
       background:
-        radial-gradient(640px 480px at 95% 4%, rgba(30, 53, 96, 0.09), transparent 65%),
-        radial-gradient(520px 420px at 0% 35%, rgba(43, 68, 112, 0.06), transparent 62%),
+        radial-gradient(640px 480px at 95% 4%, rgba(108, 146, 255, 0.20), transparent 65%),
+        radial-gradient(520px 420px at 0% 35%, rgba(139, 172, 255, 0.12), transparent 62%),
         var(--bg);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
@@ -101,7 +103,7 @@
     .brand-logo {
       width: 30px; height: 30px; flex-shrink: 0;
       border-radius: 9px;
-      box-shadow: 0 6px 16px rgba(24, 41, 74, 0.26);
+      box-shadow: 0 6px 16px rgba(62, 111, 240, 0.28);
       display: block;
     }
     .nav { display: flex; align-items: center; gap: 22px; font-size: 15px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
@@ -113,11 +115,11 @@
       border: 1.5px solid transparent; white-space: nowrap;
     }
     .btn-primary {
-      background: linear-gradient(135deg, #2B4470, var(--blue-deep));
+      background: linear-gradient(135deg, #5A88FA, var(--blue-deep));
       color: #fff;
-      box-shadow: 0 8px 20px rgba(24,41,74,0.26);
+      box-shadow: 0 8px 20px rgba(62,111,240,0.26);
     }
-    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 12px 26px rgba(24,41,74,0.36); }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 12px 26px rgba(62,111,240,0.34); }
     .btn-ghost { background: #fff; color: var(--ink); border-color: var(--blue-line); }
     .btn-ghost:hover { border-color: var(--blue); color: var(--blue); }
     .btn-sm { height: 38px; padding: 0 16px; font-size: 14px; }
@@ -126,8 +128,8 @@
     .hero {
       padding: 78px 0 84px;
       background:
-        radial-gradient(620px 460px at 88% 82%, rgba(43, 68, 112, 0.16), transparent 68%),
-        radial-gradient(460px 360px at 14% 12%, rgba(60, 88, 138, 0.09), transparent 65%),
+        radial-gradient(620px 460px at 88% 82%, rgba(92, 134, 255, 0.34), transparent 68%),
+        radial-gradient(460px 360px at 14% 12%, rgba(168, 196, 255, 0.22), transparent 65%),
         #FFFFFF;
       border-bottom: 1px solid var(--line);
     }
@@ -140,8 +142,8 @@
       background: var(--blue-soft); border: 1px solid var(--blue-line);
       color: var(--blue-deep); font-size: 13px; font-weight: 700; margin-bottom: 14px;
     }
-        .eb-inline {
-      display: inline-flex; align-items: center; gap: 7px;
+    .eb-inline {
+      display: inline-flex; align-items: center; flex-wrap: wrap; gap: 3px 7px;
       margin-top: 14px; font-size: 13px; font-weight: 600; color: var(--muted);
       letter-spacing: -0.015em;
     }
@@ -149,24 +151,25 @@
       color: var(--blue-dark); font-weight: 800; font-variant-numeric: tabular-nums;
       letter-spacing: 0.01em;
     }
+    .eb-cond { color: var(--ink-2); font-weight: 700; white-space: nowrap; }
     .eb-dot {
       width: 7px; height: 7px; border-radius: 50%; background: var(--blue);
-      box-shadow: 0 0 0 3px rgba(24,41,74,.16);
+      box-shadow: 0 0 0 3px rgba(62,111,240,.16);
       flex-shrink: 0;
     }
     .eb-timer {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 7px 14px; border-radius: 10px;
-      background: #18294A; color: #FFFFFF;
+      background: var(--navy); color: #FFFFFF;
       font-size: 13.5px; font-weight: 700; margin-bottom: 22px;
       font-variant-numeric: tabular-nums;
     }
-    .eb-timer b { color: #B9C9E6; font-weight: 800; }
+    .eb-timer b { color: #A8C3FF; font-weight: 800; }
     .hero h1 {
       font-size: clamp(32px, 4.3vw, 48px);
       font-weight: 800; line-height: 1.22; letter-spacing: -0.03em; margin-bottom: 18px;
     }
-    .hero h1 em { font-style: normal; color: var(--blue-deep); }
+    .hero h1 em { font-style: normal; color: var(--blue); }
     .hero-sub {
       font-size: 17.5px; color: var(--ink-2); line-height: 1.68; margin-bottom: 28px; max-width: 560px;
     }
@@ -182,7 +185,7 @@
       overflow: hidden;
     }
     .mock-top {
-      padding: 14px 20px; background: linear-gradient(135deg, #1E3560, #18294A); color: #fff;
+      padding: 14px 20px; background: linear-gradient(135deg, var(--navy-2), var(--navy)); color: #fff;
       display: flex; align-items: center; justify-content: space-between; font-size: 13.5px; font-weight: 700;
     }
     .mock-body { padding: 22px; display: flex; flex-direction: column; gap: 12px; }
@@ -190,18 +193,18 @@
       background: var(--blue-soft); border: 1px solid var(--blue-line);
       border-radius: 14px; padding: 14px 16px;
     }
-    .mock-alert .k { font-size: 12px; font-weight: 700; color: var(--blue-deep); margin-bottom: 4px; }
+    .mock-alert .k { font-size: 12px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
     .mock-alert .v { font-size: 15px; font-weight: 700; color: var(--ink); }
     .mock-row {
       display: grid; grid-template-columns: 68px 1fr; gap: 10px;
       padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px;
     }
     .mock-row:last-child { border-bottom: none; padding-bottom: 0; }
-    .mock-row .lbl { font-weight: 700; color: var(--blue-deep); }
+    .mock-row .lbl { font-weight: 700; color: var(--navy); }
     .mock-row .txt { color: var(--ink-2); }
     .mock-row .txt b { color: var(--ink); }
     .mock-foot {
-      padding: 12px 20px; background: #F3F5F9; border-top: 1px solid var(--line);
+      padding: 12px 20px; background: #F5F8FF; border-top: 1px solid var(--line);
       font-size: 12.5px; color: var(--muted); display: flex; justify-content: space-between;
     }
 
@@ -220,7 +223,7 @@
 
     /* Soft Metrics Strip */
     .metrics {
-      background: linear-gradient(135deg, #EEF1F6 0%, #F7F8FB 100%);
+      background: linear-gradient(135deg, #EEF3FF 0%, #F7F9FF 100%);
       border-bottom: 1px solid var(--line);
       padding: 48px 0;
     }
@@ -237,21 +240,21 @@
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .proj-card {
       position: relative; overflow: hidden;
-      background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--blue-deep); border-radius: var(--radius);
+      background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--navy-2); border-radius: var(--radius);
       padding: 26px; box-shadow: var(--shadow); transition: 0.16s ease;
     }
     .proj-card > :not(.proj-watermark) { position: relative; z-index: 1; }
     .proj-watermark {
       position: absolute; right: 12px; bottom: 4px; z-index: 0;
-      font-size: 56px; font-weight: 800; line-height: 1; letter-spacing: -0.03em;
-      color: var(--blue-deep); opacity: 0.05;
+      font-size: 36px; font-weight: 800; line-height: 1; letter-spacing: -0.03em;
+      color: var(--navy); opacity: 0.06;
       pointer-events: none; user-select: none; -webkit-user-select: none; white-space: nowrap;
     }
     .proj-chips { display: flex; flex-wrap: wrap; gap: 6px; }
     .proj-chip {
       display: inline-flex; align-items: center;
       padding: 3px 9px; border-radius: 999px;
-      background: #EEF1F6; color: #3D5270;
+      background: var(--blue-soft); color: var(--blue-dark);
       font-size: 11.5px; font-weight: 700; letter-spacing: -0.01em;
     }
     .proj-card:hover { border-color: var(--blue-line); transform: translateY(-2px); }
@@ -285,7 +288,7 @@
       transition: transform .18s ease, box-shadow .18s ease;
     }
     .cap-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
-    .cap-img { background: #F2F4F8; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .cap-img { background: #F5F8FF; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; overflow: hidden; }
     .cap-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .cap-label { padding: 12px 10px 14px; font-size: 13.5px; font-weight: 700; color: var(--ink); line-height: 1.38; letter-spacing: -0.02em; }
     .track-grid .proj-card { padding: 18px 20px; border-radius: 16px; }
@@ -299,7 +302,7 @@
       display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px;
       font-size: 12px; font-weight: 700;
     }
-    .chip.blue { background: #EEF1F7; color: #1E3560; }
+    .chip.blue { background: #EEF3FF; color: var(--blue-deep); }
     .chip.mint { background: #E9F8F2; color: #1E7E5B; }
     .chip.lav { background: #F2EEFF; color: #6445B8; }
     .chip.pink { background: #FFF0F5; color: #C24D78; }
@@ -313,7 +316,7 @@
       padding: 9px 15px; border-radius: 12px;
       background: #fff; border: 1px solid var(--blue-line);
       font-size: 14px; font-weight: 700; color: var(--ink-2);
-      box-shadow: 0 4px 12px rgba(24,41,74,0.05);
+      box-shadow: 0 4px 12px rgba(62,111,240,0.05);
     }
     .cap-pill::before { content: "·"; color: var(--blue); font-weight: 800; font-size: 18px; line-height: 1; }
 
@@ -344,13 +347,18 @@
     }
 
     /* Pricing */
+    .eb-price-row {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+      margin: -18px 0 26px;
+    }
     .eb-price-bar {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 7px 14px; border-radius: 999px;
       background: var(--blue-soft); border: 1px solid var(--blue-line);
       color: var(--blue-deep); font-size: 14px; font-weight: 800;
-      margin: -18px 0 26px; font-variant-numeric: tabular-nums;
+      font-variant-numeric: tabular-nums;
     }
+    .eb-cond-note { font-size: 13.5px; font-weight: 700; color: var(--ink-2); letter-spacing: -0.02em; }
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
     .price-card {
       background: #fff; border: 1.5px solid var(--line); border-radius: 22px;
@@ -396,9 +404,9 @@
     table { width: 100%; border-collapse: collapse; min-width: 580px; }
     th, td { padding: 16px 20px; text-align: left; border-bottom: 1px solid var(--line); font-size: 15px; }
     tr:last-child td { border-bottom: none; }
-    thead th { background: #F3F5F9; font-weight: 800; font-size: 14.5px; color: var(--ink-2); }
-    thead th.me { background: var(--blue-deep); color: #fff; }
-    td.me { background: #F0F3F8; font-weight: 700; color: var(--blue-dark); }
+    thead th { background: #F5F8FF; font-weight: 800; font-size: 14.5px; color: var(--ink-2); }
+    thead th.me { background: var(--blue); color: #fff; }
+    td.me { background: #F4F7FF; font-weight: 700; color: var(--blue-dark); }
     td.item { font-weight: 700; color: var(--ink); width: 24%; }
 
     /* Process */
@@ -415,7 +423,7 @@
     .faq-list { display: flex; flex-direction: column; gap: 12px; }
     details.faq {
       background: #fff; border: 1px solid var(--line); border-radius: 16px;
-      overflow: hidden; box-shadow: 0 6px 18px rgba(24,41,74,0.04);
+      overflow: hidden; box-shadow: 0 6px 18px rgba(62,111,240,0.04);
     }
     details.faq summary {
       padding: 18px 22px; font-size: 16px; font-weight: 700; cursor: pointer;
@@ -439,7 +447,7 @@
       overflow: hidden; box-shadow: var(--shadow);
       display: flex; flex-direction: column;
     }
-    .pf-img { aspect-ratio: 4 / 3; background: #F0F3F8; overflow: hidden; }
+    .pf-img { aspect-ratio: 4 / 3; background: var(--blue-soft); overflow: hidden; }
     .pf-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .pf-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 3px; }
     .pf-label { font-size: 15px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; line-height: 1.4; }
@@ -448,19 +456,19 @@
     /* Bottom CTA */
     .cta-sec {
       padding: 76px 0;
-      background: linear-gradient(135deg, #1E3560 0%, #18294A 100%);
+      background: linear-gradient(135deg, #2E4B85 0%, #264073 100%);
       color: #fff; text-align: center;
     }
     .cta-sec h2 { font-size: clamp(26px, 3.2vw, 38px); font-weight: 800; margin-bottom: 14px; letter-spacing: -0.02em; }
-    .cta-sec p { font-size: 17px; color: #D6DEEB; margin-bottom: 28px; }
-    .btn-white { background: #fff; color: var(--blue-deep); }
-    .btn-white:hover { background: #EEF1F6; transform: translateY(-1px); }
+    .cta-sec p { font-size: 17px; color: #DCE6F7; margin-bottom: 28px; }
+    .btn-white { background: #fff; color: var(--navy); }
+    .btn-white:hover { background: #F5F8FF; transform: translateY(-1px); }
 
     /* Footer */
-    footer { background: #F1F3F7; color: #475569; padding: 34px 0; font-size: 13.5px; border-top: 1px solid var(--line); }
+    footer { background: #F1F5FF; color: #475569; padding: 34px 0; font-size: 13.5px; border-top: 1px solid var(--line); }
     .foot-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
     .foot-brand-link { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); }
-    .foot-logo { width: 24px; height: 24px; border-radius: 7px; flex-shrink: 0; display: block; box-shadow: 0 4px 10px rgba(24,41,74,0.18); }
+    .foot-logo { width: 24px; height: 24px; border-radius: 7px; flex-shrink: 0; display: block; box-shadow: 0 4px 10px rgba(62,111,240,0.20); }
     .foot-brand { font-family: var(--font-logo); font-weight: 700; font-size: 17px; line-height: 1; letter-spacing: 0.02em; color: var(--ink); display: inline-block; transform: translateY(-1px); }
 
     @media (max-width: 900px) {
@@ -478,6 +486,7 @@
       }
       .track-grid::-webkit-scrollbar { display: none; }
       .track-grid .proj-card { flex: 0 0 70%; scroll-snap-align: start; padding: 16px 18px; }
+      .track-grid .proj-watermark { font-size: 32px; right: 10px; bottom: 3px; }
       .track-grid .proj-card h3 { font-size: 15.5px; margin-bottom: 6px; }
       .track-grid .proj-meta { font-size: 12.5px; }
     }
@@ -497,6 +506,8 @@
       .brand-word { font-size: 21px; }
       .brand-logo { width: 28px; height: 28px; }
       .eb-timer { font-size: 12.5px; padding: 6px 12px; letter-spacing: -0.02em; white-space: nowrap; }
+      .eb-inline { font-size: 12.5px; letter-spacing: -0.02em; }
+      .eb-cond-note { font-size: 13px; }
       .sec-title { font-size: 23px; letter-spacing: -0.035em; }
       .sec-desc { font-size: 14.5px; letter-spacing: -0.025em; }
       .table-wrap { overflow-x: hidden; }
@@ -517,14 +528,14 @@
       <svg class="brand-logo" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
           <linearGradient id="spLogoGrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#36568C" />
-            <stop offset="100%" stop-color="#18294A" />
+            <stop offset="0%" stop-color="#5B8BFF" />
+            <stop offset="100%" stop-color="#3E6FF0" />
           </linearGradient>
         </defs>
         <rect width="40" height="40" rx="11" fill="url(#spLogoGrad)" />
         <rect x="9.5" y="14.5" width="15.5" height="15.5" rx="3.8" fill="#FFFFFF" fill-opacity="0.34" />
         <rect x="14" y="9.5" width="16.5" height="16.5" rx="3.8" fill="#FFFFFF" />
-        <path d="M22.2 9.5h5.1v8.7a.6.6 0 0 1-.96.48l-1.59-1.22-1.59 1.22a.6.6 0 0 1-.96-.48V9.5z" fill="#4A6EA8" />
+        <path d="M22.2 9.5h5.1v8.7a.6.6 0 0 1-.96.48l-1.59-1.22-1.59 1.22a.6.6 0 0 1-.96-.48V9.5z" fill="#4374F3" />
       </svg>
       <span class="brand-word">다듬안</span>
     </a>
@@ -555,7 +566,7 @@
         <a href="#pricing" class="btn btn-primary">얼리버드 가격 보기</a>
         <a href="#track" class="btn btn-ghost">실제 수행 이력 보기</a>
       </div>
-      <div class="eb-inline"><span class="eb-dot"></span>오픈 얼리버드 마감까지 <b id="eb-cd-hero">계산 중...</b></div>
+      <div class="eb-inline"><span class="eb-dot"></span><span>오픈 얼리버드 마감까지 <b id="eb-cd-hero">계산 중...</b></span><span class="eb-cond">(상담 후 간단한 후기 작성 시)</span></div>
       <div class="hero-meta">
         <span>✓ Zoom 비대면 &amp; 서울 대면 가능</span>
         <span>✓ 상세 장소는 카카오톡 문의 시 안내</span>
@@ -830,7 +841,10 @@
     <div class="sec-eyebrow">PRICING</div>
     <h2 class="sec-title">상황에 맞는 컨설팅을 선택하세요</h2>
     <p class="sec-desc">일반 시장가 대비 합리적으로 구성한<br />오픈 얼리버드 혜택입니다.</p>
-    <div><span class="eb-price-bar">⏰ 1월 31일 마감 · <span id="eb-cd-price">계산 중...</span></span></div>
+    <div class="eb-price-row">
+      <span class="eb-price-bar">⏰ 1월 31일 마감 · <span id="eb-cd-price">계산 중...</span></span>
+      <span class="eb-cond-note">※ 상담 후 간단한 후기 작성 시 적용</span>
+    </div>
     <div class="grid-2">
       <div class="price-card">
         <div class="price-label">PLAN 01 · 방향성 집중</div>
@@ -979,6 +993,10 @@
         <div class="ans">네, 가능합니다.<br />어떤 문제를 풀고 싶은지 5줄 정도만 정리해 주시면 지원사업 선택부터 스토리 방향까지 함께 잡아 드립니다.</div>
       </details>
       <details class="faq">
+        <summary>상담 전 미리 준비해야 할 사항이 있나요?</summary>
+        <div class="ans"><strong>간단 컨설팅 (60분)</strong>은 상담 <strong>24시간 전까지</strong> 어떤 문제를 풀고 싶은지 <strong>5줄 메모</strong>만 보내 주시면 됩니다.<br /><strong>세부 컨설팅 (90분)</strong>은 상담 <strong>48시간 전까지</strong> <strong>문제점·차별성 등 기본 초안</strong>을 공유해 주세요.<br />작성하시면서 <strong>어려웠던 점·특히 보완하고 싶은 부분</strong>을 함께 메모해 주시면, 사전 검토를 거쳐 본 상담에서 핵심만 짚어 드립니다.</div>
+      </details>
+      <details class="faq">
         <summary>발표자료 컨설팅도 가능한가요?</summary>
         <div class="ans">네, 가능합니다.<br />사업계획서뿐 아니라 발표자료(피칭·발표 PPT)의 구조화·스토리라인·시각화까지 함께 컨설팅합니다.<br />디자인을 전공하고 제안서·IR·카탈로그를 직접 제작해 온 경험으로, AI가 뽑아 주는 발표자료가 평가위원 시각에서 핵심을 짚지 못하고 획일화된 디자인으로 성의 없고 인위적으로 보이는 문제까지 짚어 드립니다.</div>
       </details>
@@ -1000,14 +1018,14 @@
       <svg class="foot-logo" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
           <linearGradient id="spLogoGradFoot" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#36568C" />
-            <stop offset="100%" stop-color="#18294A" />
+            <stop offset="0%" stop-color="#5B8BFF" />
+            <stop offset="100%" stop-color="#3E6FF0" />
           </linearGradient>
         </defs>
         <rect width="40" height="40" rx="11" fill="url(#spLogoGradFoot)" />
         <rect x="9.5" y="14.5" width="15.5" height="15.5" rx="3.8" fill="#FFFFFF" fill-opacity="0.34" />
         <rect x="14" y="9.5" width="16.5" height="16.5" rx="3.8" fill="#FFFFFF" />
-        <path d="M22.2 9.5h5.1v8.7a.6.6 0 0 1-.96.48l-1.59-1.22-1.59 1.22a.6.6 0 0 1-.96-.48V9.5z" fill="#4A6EA8" />
+        <path d="M22.2 9.5h5.1v8.7a.6.6 0 0 1-.96.48l-1.59-1.22-1.59 1.22a.6.6 0 0 1-.96-.48V9.5z" fill="#4374F3" />
       </svg>
       <span class="foot-brand">다듬안</span>
     </a>
