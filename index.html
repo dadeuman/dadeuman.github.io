@@ -179,14 +179,14 @@
       height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
     }
     .brand {
-      display: inline-flex; align-items: center; gap: 9px;
+      display: inline-flex; align-items: center; gap: 10px;
       color: var(--ink);
     }
-    .brand-word { font-size: 19px; }
+    .brand-word { font-size: 21.5px; }
     /* B-1 lockup: 다듬안(ExtraBold navy) + DADEUMAN(SemiBold slate, optically inset) */
     .wordmark {
       display: inline-flex; flex-direction: column; justify-content: center;
-      gap: 0.18em;
+      gap: 0.15em;
       font-family: var(--font-logo);
       line-height: 1; text-align: left;
     }
@@ -199,14 +199,14 @@
     .wm-en {
       display: flex; justify-content: space-between;
       padding: 0 1.1px;
-      font-weight: 600; font-size: 0.265em; line-height: 1;
+      font-weight: 600; font-size: 6.8px; line-height: 1;
       letter-spacing: 0; color: #475569; white-space: nowrap;
     }
     .wm-en span { display: block; }
     .brand-logo {
-      width: 30px; height: 30px; flex-shrink: 0;
-      border-radius: 9px;
-      box-shadow: 0 6px 16px rgba(62, 111, 240, 0.28);
+      width: 36px; height: 36px; flex-shrink: 0;
+      border-radius: 10px;
+      box-shadow: 0 7px 18px rgba(62, 111, 240, 0.28);
       display: block;
     }
     .nav { display: flex; align-items: center; gap: 22px; font-size: 15px; font-weight: 600; color: var(--ink-2); white-space: nowrap; }
@@ -227,45 +227,8 @@
     .btn-ghost:hover { border-color: var(--blue); color: var(--blue); }
     .btn-sm { height: 38px; padding: 0 16px; font-size: 14px; }
 
-    /* Header right actions + mobile nav toggle */
+    /* Header right actions */
     .hdr-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-    .nav-toggle {
-      display: none; align-items: center; justify-content: center;
-      width: 40px; height: 40px; padding: 0; flex-shrink: 0;
-      border: 1px solid var(--blue-line); border-radius: 10px;
-      background: #fff; color: var(--ink); cursor: pointer;
-      transition: border-color 0.16s ease, color 0.16s ease;
-    }
-    .nav-toggle:hover { border-color: var(--blue); color: var(--blue); }
-    .nav-toggle-bars { position: relative; display: block; width: 18px; height: 14px; }
-    .nav-toggle-bars span {
-      position: absolute; left: 0; width: 18px; height: 2px; border-radius: 2px;
-      background: currentColor; transition: transform 0.2s ease, opacity 0.2s ease, top 0.2s ease;
-    }
-    .nav-toggle-bars span:nth-child(1) { top: 0; }
-    .nav-toggle-bars span:nth-child(2) { top: 6px; }
-    .nav-toggle-bars span:nth-child(3) { top: 12px; }
-    .nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(1) { top: 6px; transform: rotate(45deg); }
-    .nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(2) { opacity: 0; }
-    .nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(3) { top: 6px; transform: rotate(-45deg); }
-
-    /* Mobile dropdown nav (≤900px) */
-    .m-nav {
-      display: none;
-      position: absolute; left: 0; right: 0; top: 100%;
-      background: #FFFFFF;
-      border-bottom: 1px solid var(--line);
-      box-shadow: 0 18px 40px rgba(17, 24, 39, 0.10);
-    }
-    .m-nav-in { display: flex; flex-direction: column; padding-top: 4px; padding-bottom: 8px; }
-    .m-nav a {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 14px 2px; font-size: 15.5px; font-weight: 700; color: var(--ink-2);
-      border-bottom: 1px solid var(--line); transition: color 0.16s ease;
-    }
-    .m-nav a:last-child { border-bottom: none; }
-    .m-nav a:hover, .m-nav a:active { color: var(--blue); }
-    .m-nav a::after { content: "→"; font-size: 13px; font-weight: 600; color: var(--blue); opacity: 0.7; }
 
     /* Hero — clean white with a single faint top glow */
     .hero {
@@ -564,6 +527,16 @@
     tr:last-child td { border-bottom: none; }
     thead th { background: #F5F8FF; font-weight: 800; font-size: 14.5px; color: var(--ink-2); }
     thead th.me { background: var(--blue); color: #fff; }
+    .cmp-lockup {
+      display: inline-flex; align-items: center; gap: 7px;
+      vertical-align: middle;
+      font-family: var(--font-logo); font-weight: 800; font-size: 15.5px; line-height: 1;
+      letter-spacing: 0.04em; color: #fff; white-space: nowrap;
+    }
+    .cmp-logo {
+      width: 22px; height: 22px; flex-shrink: 0; display: block; border-radius: 6px;
+      box-shadow: 0 0 0 1.5px rgba(255,255,255,0.92), 0 2px 7px rgba(15,28,60,0.22);
+    }
     td.me { background: #F4F7FF; font-weight: 700; color: var(--blue-dark); }
     td.item { font-weight: 700; color: var(--ink); width: 24%; }
 
@@ -626,9 +599,9 @@
     footer { background: #FAFBFD; color: #475569; padding: 34px 0; font-size: 13.5px; border-top: 1px solid var(--line); }
     .foot-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
     .foot-brand-link { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); }
-    .foot-logo { width: 24px; height: 24px; border-radius: 7px; flex-shrink: 0; display: block; box-shadow: 0 4px 10px rgba(62,111,240,0.20); }
-    .foot-brand { font-size: 15.5px; }
-    .foot-brand .wm-en { padding: 0 0.9px; }
+    .foot-logo { width: 29px; height: 29px; border-radius: 8px; flex-shrink: 0; display: block; box-shadow: 0 5px 12px rgba(62,111,240,0.20); }
+    .foot-brand { font-size: 17.5px; }
+    .foot-brand .wm-en { font-size: 5.8px; padding: 0 0.9px; }
 
     @media (max-width: 900px) {
       .hero-grid, .grid-3, .grid-2, .grid-4 { grid-template-columns: 1fr; }
@@ -641,8 +614,6 @@
       .metric .l { font-size: 13px; margin-bottom: 2px; }
       .metric .s { font-size: 12px; }
       .nav { display: none; }
-      .nav-toggle { display: inline-flex; }
-      .m-nav.open { display: block; }
       .hdr-cta { height: 36px; padding: 0 13px; font-size: 13px; border-radius: 10px; }
       .hero { padding: 48px 0 56px; }
       .sec { padding: 56px 0; }
@@ -673,9 +644,10 @@
       .badge { font-size: 12.5px; padding: 6px 12px; letter-spacing: -0.02em; white-space: nowrap; }
       .pf-card { flex: 0 0 82%; }
       .pf-rail { gap: 12px; }
-      .brand { gap: 8px; }
-      .brand-word { font-size: 17.5px; }
-      .brand-logo { width: 28px; height: 28px; }
+      .brand { gap: 8.5px; }
+      .brand-word { font-size: 19.5px; }
+      .brand .wm-en { font-size: 6.2px; }
+      .brand-logo { width: 33px; height: 33px; border-radius: 9.5px; }
       .eb-cd { margin-top: 10px; padding: 8px 9px 7px; gap: 4px; border-radius: 14px; }
       .eb-cd-num { min-width: 38px; height: 34px; padding: 0 6px; font-size: 17px; border-radius: 9px; }
       .eb-cd-lbl { font-size: 8.5px; letter-spacing: 0.1em; }
@@ -690,6 +662,8 @@
       table { min-width: 0; table-layout: fixed; }
       th, td { padding: 13px 10px; font-size: 12.5px; line-height: 1.48; letter-spacing: -0.015em; word-break: keep-all; overflow-wrap: break-word; vertical-align: middle; }
       thead th { font-size: 12px; padding: 12px 10px; line-height: 1.35; }
+      .cmp-lockup { gap: 6px; font-size: 13px; }
+      .cmp-logo { width: 20px; height: 20px; border-radius: 5.5px; }
       td.item { width: 25%; font-size: 12px; font-weight: 700; white-space: normal; }
       th:nth-child(2), td:nth-child(2) { width: 32%; }
       th:nth-child(3), td:nth-child(3) { width: 43%; }
@@ -698,8 +672,10 @@
       .hdr-in { gap: 8px; }
       .hdr-actions { gap: 6px; }
       .hdr-cta { padding: 0 10px; font-size: 12.5px; }
-      .brand { gap: 7px; }
-      .brand-word { font-size: 16.5px; }
+      .brand { gap: 7.5px; }
+      .brand-word { font-size: 18.5px; }
+      .brand .wm-en { font-size: 5.9px; }
+      .brand-logo { width: 31px; height: 31px; border-radius: 9px; }
     }
   </style>
 </head>
@@ -733,22 +709,8 @@
     </nav>
     <div class="hdr-actions">
       <a href="#cta" class="btn btn-primary btn-sm hdr-cta open-kakao-link">카카오톡 상담</a>
-      <button type="button" class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
-        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-      </button>
     </div>
   </div>
-  <nav class="m-nav" id="mobileNav" aria-label="모바일 메뉴">
-    <div class="container m-nav-in">
-      <a href="#track">Track Record</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#strengths">Why Me</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#compare">Compare</a>
-      <a href="#process">Process</a>
-      <a href="#faq">Faq</a>
-    </div>
-  </nav>
 </header>
 
 <section class="hero">
@@ -1114,7 +1076,7 @@
           <tr>
             <th>비교 항목</th>
             <th>일반 컨설팅</th>
-            <th class="me">다듬안</th>
+            <th class="me"><span class="cmp-lockup"><svg class="cmp-logo" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="spLogoGradCmp" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#5B8BFF" /><stop offset="100%" stop-color="#3E6FF0" /></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#spLogoGradCmp)" /><rect x="9.5" y="14.5" width="15.5" height="15.5" rx="3.8" fill="#FFFFFF" fill-opacity="0.34" /><rect x="14" y="9.5" width="16.5" height="16.5" rx="3.8" fill="#FFFFFF" /><path d="M22.2 9.5h5.1v8.7a.6.6 0 0 1-.96.48l-1.59-1.22-1.59 1.22a.6.6 0 0 1-.96-.48V9.5z" fill="#4374F3" /></svg><span>다듬안</span></span></th>
           </tr>
         </thead>
         <tbody>
@@ -1250,38 +1212,6 @@
     el.setAttribute("target", "_blank");
     el.setAttribute("rel", "noopener");
   });
-
-  // 모바일 헤더 드롭다운 메뉴 (≤900px)
-  (function() {
-    var toggle = document.getElementById("navToggle");
-    var panel = document.getElementById("mobileNav");
-    if (!toggle || !panel) return;
-    function setOpen(open) {
-      panel.classList.toggle("open", open);
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
-      toggle.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
-    }
-    toggle.addEventListener("click", function() {
-      setOpen(!panel.classList.contains("open"));
-    });
-    panel.querySelectorAll("a").forEach(function(link) {
-      link.addEventListener("click", function() { setOpen(false); });
-    });
-    document.addEventListener("click", function(e) {
-      if (!panel.classList.contains("open")) return;
-      if (toggle.contains(e.target) || panel.contains(e.target)) return;
-      setOpen(false);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && panel.classList.contains("open")) {
-        setOpen(false);
-        toggle.focus();
-      }
-    });
-    window.addEventListener("resize", function() {
-      if (window.innerWidth > 900 && panel.classList.contains("open")) setOpen(false);
-    });
-  })();
 
   // 실시간 얼리버드 마감 카운트다운 (2027-01-31 23:59:59 KST) — 히어로 인라인 텍스트 + 가격 네이비 박스
   (function() {
