@@ -169,7 +169,7 @@
       font-size: 17.5px; color: var(--ink-2); line-height: 1.68; margin-bottom: 28px; max-width: 560px;
     }
     .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
-    .hero-meta { font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 16px; }
+    .hero-meta { font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 
     /* Mock Diagnosis Card */
     .mock-card {
@@ -238,17 +238,6 @@
       padding: 26px; box-shadow: var(--shadow); transition: 0.16s ease;
     }
     .proj-card:hover { border-color: var(--blue-line); transform: translateY(-2px); }
-        .track-bar { display: none; justify-content: flex-end; margin: -24px 0 12px; }
-    .track-arrows { display: inline-flex; gap: 8px; }
-    .track-arrow {
-      width: 34px; height: 34px; border-radius: 50%;
-      border: 1px solid var(--blue-line); background: #fff; color: var(--blue-dark);
-      font-size: 20px; line-height: 1; font-weight: 700;
-      display: inline-flex; align-items: center; justify-content: center;
-      cursor: pointer; box-shadow: 0 4px 12px rgba(74,123,247,.10);
-      transition: transform .15s ease, background .15s ease;
-    }
-    .track-arrow:active { transform: scale(.94); background: var(--blue-soft); }
     .track-grid { display: none; }
     /* PC marquee — 수행이력 9개 카드가 좌우로 천천히 흐름 */
     .track-marquee {
@@ -466,7 +455,6 @@
       .pf-card { flex: 0 0 calc((100% - 18px) / 2); }
       .pf-rail { gap: 18px; }
       .track-marquee { display: none; }
-      .track-bar { display: flex; }
       .track-grid {
         display: flex; overflow-x: auto; gap: 12px;
         scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
@@ -482,7 +470,7 @@
     }
     @media (max-width: 720px) {
       .hero-sub { font-size: 14px; line-height: 1.65; letter-spacing: -0.02em; }
-      .hero-meta { flex-direction: column; gap: 6px; font-size: 13.5px; }
+      .hero-meta { flex-direction: column; gap: 3px; margin-top: 12px; font-size: 13.5px; }
       .price-sub { font-size: 13.5px; letter-spacing: -0.025em; }
       .price-list li { font-size: 13.5px; letter-spacing: -0.025em; line-height: 1.45; }
       .cap-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 24px; }
@@ -539,7 +527,7 @@
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <div class="badge">정부지원사업 · 스타트업 1:1 맞춤 컨설팅</div>
+      <div class="badge">정부지원사업 1:1 맞춤 컨설팅</div>
       <h1>AI가 못 쓰는 대표님만의<br /><em>사업 스토리</em>,<br />현업 실무자가 완성합니다</h1>
       <p class="hero-sub">
         <strong>누적 약 18억 원 수주 · 정부사업 20건+ 기획·운영</strong><br />
@@ -617,12 +605,6 @@
     <div class="sec-eyebrow">TRACK RECORD</div>
     <h2 class="sec-title">실제로 수행한 주요 정부지원사업 유형</h2>
     <p class="sec-desc">소규모 단독 과제부터 대형 컨소시엄까지<br />기획·협약·운영·보고 전 과정을 수행했습니다.</p>
-    <div class="track-bar">
-      <div class="track-arrows">
-        <button type="button" class="track-arrow" id="trackPrev" aria-label="이전 과제">‹</button>
-        <button type="button" class="track-arrow" id="trackNext" aria-label="다음 과제">›</button>
-      </div>
-    </div>
     <div class="track-marquee" id="trackMarquee"></div>
     <div class="track-grid" id="trackGrid">
       <div class="proj-card">
@@ -1014,18 +996,6 @@
     }
     tick();
     setInterval(tick, 1000);
-  })();
-</script>
-<script>
-  (function(){
-    var g = document.getElementById('trackGrid');
-    var p = document.getElementById('trackPrev');
-    var n = document.getElementById('trackNext');
-    if (g && p && n) {
-      var step = function(){ return Math.max(220, Math.round(g.clientWidth * 0.72)); };
-      p.addEventListener('click', function(){ g.scrollBy({ left: -step(), behavior: 'smooth' }); });
-      n.addEventListener('click', function(){ g.scrollBy({ left: step(), behavior: 'smooth' }); });
-    }
   })();
 </script>
 <script>
