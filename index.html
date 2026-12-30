@@ -655,7 +655,7 @@
     .step-arrow {
       position: absolute; top: 50%; left: 100%;
       width: 18px; height: 18px;
-      margin: -9px 0 0 calc(var(--step-gap) / 2 - 9px);
+      margin: -9px 0 0 calc(var(--step-gap) / 2 - 8px); /* -8px: center in gap, +1px card border */
       color: #9BB0D4; pointer-events: none; display: block;
     }
 
@@ -722,7 +722,7 @@
       .grid-4 { --step-gap: 26px; }
       .step-arrow {
         top: 100%; left: 50%;
-        margin: calc(var(--step-gap) / 2 - 9px) 0 0 -9px;
+        margin: calc(var(--step-gap) / 2 - 8px) 0 0 -9px; /* +1px card border */
         transform: rotate(90deg);
       }
       .metrics { padding: 22px 0; }
