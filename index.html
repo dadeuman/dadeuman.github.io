@@ -643,14 +643,21 @@
     td.item { font-weight: 700; color: var(--ink); width: 24%; }
 
     /* Process */
-    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .grid-4 { --step-gap: 28px; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--step-gap); }
     .step-card {
+      position: relative;
       background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
       padding: 24px; box-shadow: var(--shadow);
     }
     .step-num { font-size: 13px; font-weight: 800; color: var(--blue); margin-bottom: 10px; }
     .step-card h4 { font-size: 18px; font-weight: 800; margin-bottom: 8px; }
     .step-card p { font-size: 14.5px; color: var(--muted); }
+    .step-arrow {
+      position: absolute; top: 50%; left: 100%;
+      width: 18px; height: 18px;
+      margin: -9px 0 0 calc(var(--step-gap) / 2 - 9px);
+      color: #9BB0D4; pointer-events: none; display: block;
+    }
 
     /* FAQ */
     .faq-list { display: flex; flex-direction: column; gap: 12px; }
@@ -712,6 +719,12 @@
 
     @media (max-width: 900px) {
       .hero-grid, .grid-3, .grid-2, .grid-4 { grid-template-columns: 1fr; }
+      .grid-4 { --step-gap: 26px; }
+      .step-arrow {
+        top: 100%; left: 50%;
+        margin: calc(var(--step-gap) / 2 - 9px) 0 0 -9px;
+        transform: rotate(90deg);
+      }
       .metrics { padding: 22px 0; }
       .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .metric { padding: 22px 16px; }
@@ -1251,16 +1264,19 @@
         <div class="step-num">STEP 01</div>
         <h4>카카오톡 문의</h4>
         <p>희망 사업(예창패·초창패)과 간단/세부 중 선택해 일정과 방식(Zoom·서울 대면)을 맞춥니다.</p>
+        <svg class="step-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M7.5 4.5 13 10l-5.5 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
       </div>
       <div class="step-card">
         <div class="step-num">STEP 02</div>
         <h4>사전 서면 제출 · 검토</h4>
         <p><strong>간단</strong>은 사업계획서 없이 24시간 전 <strong>5줄 메모만</strong>,<br /><strong>세부</strong>는 48시간 전 초안·요약본 1~2장과 질문 3가지를 받아 <span class="nw">미리 검토·자료 조사를</span> 진행합니다.</p>
+        <svg class="step-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M7.5 4.5 13 10l-5.5 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
       </div>
       <div class="step-card">
         <div class="step-num">STEP 03</div>
         <h4>1:1 실전 코칭</h4>
         <p>사전 검토를 바탕으로 설명은 줄이고, 60분/90분 동안 스토리·발표자료 구성·심사위원 시선 피드백에 집중합니다.</p>
+        <svg class="step-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M7.5 4.5 13 10l-5.5 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
       </div>
       <div class="step-card">
         <div class="step-num">STEP 04</div>
