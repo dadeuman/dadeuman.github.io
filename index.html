@@ -221,7 +221,7 @@
     .nav a:hover { color: var(--blue); }
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      height: 46px; padding: 0 22px; border-radius: 12px;
+      height: 46px; padding: 0 22px; border-radius: 10px;
       font-size: 15px; font-weight: 700; cursor: pointer; transition: 0.16s ease;
       border: 1.5px solid transparent; white-space: nowrap;
     }
@@ -238,7 +238,12 @@
       box-shadow: 0 2px 8px rgba(21, 34, 56, 0.05);
     }
     .btn-ghost:hover { background: #F4F7FC; border-color: #B9CBE6; color: #1E2F4D; }
-    .btn-sm { height: 38px; padding: 0 16px; font-size: 14px; }
+    .btn-outline {
+      background: #FFFFFF; border: 1.5px solid var(--blue); color: #2B5CD9;
+      box-shadow: 0 2px 8px rgba(62,111,240,0.10);
+    }
+    .btn-outline:hover { background: #F2F6FF; border-color: var(--blue-deep); color: #2548B8; }
+    .btn-sm { height: 38px; padding: 0 16px; font-size: 14px; border-radius: 9px; }
 
     /* Header right actions */
     .hdr-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
@@ -413,9 +418,9 @@
     .proj-chip.chip-oda { background: #EAF6F5; color: #0F6E6E; border-color: #CDE9E6; }
     .proj-chip.chip-rd { background: #EEF3FD; color: #2653B8; border-color: #D3E0FA; }
     .proj-chip.chip-global { background: #EDF0F6; color: #2C3E66; border-color: #D2DAE8; }
-    .proj-chip.chip-poc { background: #F1EEFB; color: #553C9A; border-color: #DDD4F5; }
-    .proj-chip.chip-biz { background: #FBF4E6; color: #925E0E; border-color: #EFE0C1; }
-    .proj-chip.chip-ip { background: #F8EEF2; color: #8B3A5E; border-color: #EBD4DD; }
+    .proj-chip.chip-poc { background: #FEF9E1; color: #8A6500; border-color: #F5E5A3; }
+    .proj-chip.chip-biz { background: #FFF3E0; color: #A14B00; border-color: #F5D3A8; }
+    .proj-chip.chip-ip { background: #EEF8F0; color: #266B36; border-color: #CDE9D3; }
     .proj-card:hover { border-color: var(--blue-line); transform: translateY(-2px); }
     .track-grid { display: none; }
     /* PC marquee — 수행이력 9개 카드가 좌우로 천천히 흐름 */
@@ -644,7 +649,7 @@
     .cta-sec p { font-size: 17px; color: #DCE6F7; margin-bottom: 28px; }
     .btn-white {
       background: rgba(255, 255, 255, 0.96); color: #1E2F4D;
-      border: 1.5px solid #FFFFFF;
+      border: 1.5px solid #FFFFFF; border-radius: 11px;
       box-shadow: 0 2px 8px rgba(21, 34, 56, 0.10);
     }
     .btn-white:hover { background: #F4F7FC; transform: translateY(-1px); }
@@ -669,7 +674,7 @@
       .metric .l { font-size: 13px; margin-bottom: 2px; }
       .metric .s { font-size: 12px; }
       .nav { display: none; }
-      .hdr-cta { height: 36px; padding: 0 13px; font-size: 13px; border-radius: 10px; }
+      .hdr-cta { height: 36px; padding: 0 13px; font-size: 13px; border-radius: 9px; }
       .hero { padding: 48px 0 56px; }
       .sec { padding: 56px 0; }
       .pf-card { flex: 0 0 calc((100% - 18px) / 2); }
@@ -1094,7 +1099,7 @@
           <li><span><strong>초안 불필요</strong>·24시간 전 <strong>5줄 메모만</strong> 전달</span></li>
           <li>상담 후 카톡 3줄 요약</li>
         </ul>
-        <a href="#cta" class="btn btn-ghost open-kakao-link">간단 컨설팅 문의</a>
+        <a href="#cta" class="btn btn-outline open-kakao-link">간단 컨설팅 문의</a>
       </div>
 
       <div class="price-card featured">
