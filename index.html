@@ -407,8 +407,15 @@
       display: inline-flex; align-items: center;
       padding: 3px 9px; border-radius: 999px;
       background: var(--blue-soft); color: var(--blue-dark);
+      border: 1px solid transparent;
       font-size: 11.5px; font-weight: 700; letter-spacing: -0.01em;
     }
+    .proj-chip.chip-oda { background: #EAF6F5; color: #0F6E6E; border-color: #CDE9E6; }
+    .proj-chip.chip-rd { background: #EEF3FD; color: #2653B8; border-color: #D3E0FA; }
+    .proj-chip.chip-global { background: #EDF0F6; color: #2C3E66; border-color: #D2DAE8; }
+    .proj-chip.chip-poc { background: #F1EEFB; color: #553C9A; border-color: #DDD4F5; }
+    .proj-chip.chip-biz { background: #FBF4E6; color: #925E0E; border-color: #EFE0C1; }
+    .proj-chip.chip-ip { background: #F8EEF2; color: #8B3A5E; border-color: #EBD4DD; }
     .proj-card:hover { border-color: var(--blue-line); transform: translateY(-2px); }
     .track-grid { display: none; }
     /* PC marquee — 수행이력 9개 카드가 좌우로 천천히 흐름 */
@@ -805,7 +812,7 @@
           <div class="txt">막연한 트렌드 나열 대신 <b><span class="nw">대표님이 현장에서 겪은</span> <span class="nw">고객의 실제 고민</span></b><span class="nw">으로 재설계</span></div>
         </div>
         <div class="mock-row">
-          <div class="lbl"><svg class="mock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg>차별화</div>
+          <div class="lbl"><svg class="mock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>차별화</div>
           <div class="txt">기존 대안의 한계를 짚고 <b class="nw">왜 이 팀이 지금 해야 하는지</b> <span class="nw">서사·수치 연결</span></div>
         </div>
         <div class="mock-row">
@@ -859,7 +866,7 @@
           <span>유형 · <b>ODA | 컨소시엄</b></span>
           <span>규모 · <b>약 7억 원</b> (2024~2026)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">해외 실증</span><span class="proj-chip">현지 파트너</span></div>
+        <div class="proj-chips"><span class="proj-chip chip-oda">해외 실증</span><span class="proj-chip chip-oda">현지 파트너</span></div>
       </div>
 
       <div class="proj-card">
@@ -869,7 +876,7 @@
           <span>유형 · <b>ODA | 컨소시엄</b></span>
           <span>규모 · <b>5억 원</b> (2025~2027)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">해외 실증</span><span class="proj-chip">현지 파트너</span></div>
+        <div class="proj-chips"><span class="proj-chip chip-oda">해외 실증</span><span class="proj-chip chip-oda">현지 파트너</span></div>
       </div>
 
       <div class="proj-card">
@@ -879,7 +886,7 @@
           <span>유형 · <b>R&amp;D | 대형 컨소시엄</b></span>
           <span>규모 · <b>65억 원</b> (2026~2028)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">공동 개발</span><span class="proj-chip">기술 고도화</span></div>
+        <div class="proj-chips"><span class="proj-chip chip-rd">공동 개발</span><span class="proj-chip chip-rd">기술 고도화</span></div>
       </div>
 
       <div class="proj-card">
@@ -889,7 +896,7 @@
           <span>유형 · <b>R&amp;D | 컨소시엄</b></span>
           <span>규모 · <b>7.5억 원</b> (2021~2023)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">공동 개발</span><span class="proj-chip">기술 고도화</span></div>
+        <div class="proj-chips"><span class="proj-chip chip-rd">공동 개발</span><span class="proj-chip chip-rd">기술 고도화</span></div>
       </div>
 
       <div class="proj-card">
@@ -899,7 +906,7 @@
           <span>유형 · <b>사업화 | 협업 과제</b></span>
           <span>규모 · <b>약 1억 원</b> (2023~2024)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">대기업 협업</span><span class="proj-chip">PoC</span></div>
+        <div class="proj-chips"><span class="proj-chip chip-poc">대기업 협업</span><span class="proj-chip chip-poc">PoC</span></div>
       </div>
 
       <div class="proj-card">
@@ -909,7 +916,7 @@
           <span>유형 · <b>바우처 | 컨소시엄</b></span>
           <span>규모 · <b>약 2.4억 원</b> (2026)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">수요·공급 연계</span><span class="proj-chip">사업화</span></div>
+        <div class="proj-chips"><span class="proj-chip chip-biz">수요·공급 연계</span><span class="proj-chip chip-biz">사업화</span></div>
       </div>
 
       <div class="proj-card">
@@ -919,7 +926,7 @@
           <span>유형 · <b>사업화 | 단독</b></span>
           <span>규모 · <b>2억 원</b> (2023)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">초기 사업화</span><span class="proj-chip">시장 검증</span></div>
+        <div class="proj-chips"><span class="proj-chip chip-biz">초기 사업화</span><span class="proj-chip chip-biz">시장 검증</span></div>
       </div>
 
       <div class="proj-card">
@@ -929,7 +936,7 @@
           <span>유형 · <b>R&amp;D | 단독</b></span>
           <span>규모 · <b>1.6억 원</b> (2024~2025)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">글로벌 진출</span><span class="proj-chip">기술 고도화</span></div>
+        <div class="proj-chips"><span class="proj-chip chip-global">글로벌 진출</span><span class="proj-chip chip-rd">기술 고도화</span></div>
       </div>
 
       <div class="proj-card">
@@ -939,7 +946,7 @@
           <span>유형 · <b>IP-R&amp;D | 컨소시엄</b></span>
           <span>규모 · <b>약 1.7억 원</b> (2024)</span>
         </div>
-        <div class="proj-chips"><span class="proj-chip">특허 전략</span><span class="proj-chip">디자인 융합</span></div>
+        <div class="proj-chips"><span class="proj-chip chip-ip">특허 전략</span><span class="proj-chip chip-ip">디자인 융합</span></div>
       </div>
     </div>
 
@@ -1076,7 +1083,6 @@
         <div class="price-label">PLAN 01 · 방향성 집중</div>
         <h3>간단 컨설팅</h3>
         <p class="price-sub">60분 · 지원 방향성·발표자료 진단</p>
-        <p class="price-hl">사업계획서 없이 <strong>5줄 메모만</strong></p>
         <div class="price-box">
           <div class="price-old">정가 100,000원</div>
           <div class="price-now">90,000원<span>얼리버드</span></div>
@@ -1085,7 +1091,7 @@
           <li>예창패·초창패 적합성 및 사업 진단</li>
           <li>스토리·차별화 방향성 집중 코칭</li>
           <li>사업계획서 없이 감점 포인트 집중 피드백</li>
-          <li><strong>초안 불필요</strong> · 24시간 전 <strong>5줄 메모만</strong> 전달</li>
+          <li><span><strong>초안 불필요</strong>·24시간 전 <strong>5줄 메모만</strong> 전달</span></li>
           <li>상담 후 카톡 3줄 요약</li>
         </ul>
         <a href="#cta" class="btn btn-ghost open-kakao-link">간단 컨설팅 문의</a>
