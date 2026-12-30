@@ -329,14 +329,14 @@
     /* Pricing countdown: full-width 4-box strip aligned to container margins (separators dropped, gaps replace them) */
     #eb-cd-price {
       display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
-      align-items: stretch; gap: 10px;
-      width: 100%; max-width: 640px; padding: 12px;
-      border-radius: 18px;
+      align-items: stretch; gap: 12px;
+      width: 100%; max-width: none; padding: 14px;
+      border-radius: 20px;
     }
     #eb-cd-price .eb-cd-sep { display: none; }
-    #eb-cd-price .eb-cd-unit { width: 100%; min-width: 0; gap: 6px; }
-    #eb-cd-price .eb-cd-num { width: 100%; min-width: 0; height: 46px; font-size: 22px; border-radius: 12px; }
-    #eb-cd-price .eb-cd-lbl { font-size: 10px; }
+    #eb-cd-price .eb-cd-unit { width: 100%; min-width: 0; gap: 7px; }
+    #eb-cd-price .eb-cd-num { width: 100%; min-width: 0; height: 54px; font-size: 24px; border-radius: 12px; }
+    #eb-cd-price .eb-cd-lbl { font-size: 10.5px; }
     .hero h1 {
       font-size: clamp(32px, 4.3vw, 48px);
       font-weight: 800; line-height: 1.22; letter-spacing: -0.03em; margin-bottom: 18px;
@@ -537,7 +537,7 @@
     /* Pricing */
     .eb-price-row {
       display: flex; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 10px;
-      margin: -18px 0 26px;
+      margin: 0 0 30px;
     }
     .eb-price-deadline {
       display: inline-flex; align-items: center; gap: 6px;
@@ -545,14 +545,14 @@
     }
     .eb-price-row .eb-cd { margin-top: 0; }
     .eb-cta-note {
-      width: 100%; max-width: 640px;
+      width: 100%; max-width: 720px; align-self: center;
       font-size: 13px; line-height: 1.55; letter-spacing: -0.02em;
       color: #334155; text-align: center; word-break: keep-all;
     }
     .eb-cta-note b { color: var(--navy); font-weight: 800; }
     .eb-cond-wrap {
-      display: flex; justify-content: center;
-      margin: -22px 0 40px;
+      display: flex; justify-content: flex-start;
+      margin: -20px 0 28px;
     }
     .eb-cond-pill {
       display: inline-flex; align-items: center; gap: 6px;
@@ -621,6 +621,11 @@
     }
 
     /* Comparison table */
+    /* Desktop: keep every comparison cell on one line (soft breaks only show on mobile) */
+    .cmp-br { display: none; }
+    @media (min-width: 901px) {
+      #compare th, #compare td { white-space: nowrap; }
+    }
     .table-wrap {
       overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius);
       background: #fff; box-shadow: var(--shadow);
@@ -718,6 +723,7 @@
     .foot-brand .wm-en { font-size: 5.8px; padding: 0 0.9px; }
 
     @media (max-width: 900px) {
+      .cmp-br { display: inline; }
       .hero-grid, .grid-3, .grid-2, .grid-4 { grid-template-columns: 1fr; }
       .grid-4 { --step-gap: 26px; }
       .step-arrow {
@@ -782,7 +788,7 @@
       .eb-inline { font-size: 14.5px; letter-spacing: -0.025em; gap: 2px 7px; }
       .eb-price-row { gap: 8px; }
       .eb-cta-note { font-size: 12.5px; }
-      .eb-cond-wrap { margin: -20px 0 34px; }
+      .eb-cond-wrap { margin: -20px 0 30px; }
       .eb-cond-pill { font-size: 11.5px; padding: 5.5px 11px; gap: 5px; }
       .eb-cond-ico { width: 12px; height: 12px; }
       .sec-title { font-size: 23px; letter-spacing: -0.035em; }
@@ -1221,32 +1227,32 @@
           <tr>
             <td class="item">경력 성격</td>
             <td>이론·외주·서면 중심</td>
-            <td class="me">6년 7개월 실무자<br />20건+ · 약 18억 수주</td>
+            <td class="me">6년 7개월 실무자<br class="cmp-br" /> 20건+ · 약 18억 수주</td>
           </tr>
           <tr>
             <td class="item">스토리 구체화</td>
-            <td>템플릿·AI 문장 위주<br />첨삭</td>
-            <td class="me">대표님 경험에서 나온<br />고유 스토리 설계</td>
+            <td>템플릿·AI 문장 위주<br class="cmp-br" /> 첨삭</td>
+            <td class="me">대표님 경험에서 나온<br class="cmp-br" /> 고유 스토리 설계</td>
           </tr>
           <tr>
             <td class="item">발표·IR 시선</td>
             <td>별도 고가 옵션 추가</td>
-            <td class="me">국제 대회 본선 1위<br />영문 IR · 발표자료 코칭</td>
+            <td class="me">국제 대회 본선 1위<br class="cmp-br" /> 영문 IR · 발표자료 코칭</td>
           </tr>
           <tr>
             <td class="item">간단 60분</td>
             <td>15만 ~ 33만 원대</td>
-            <td class="me">얼리버드 9만 원<br />정가 10만 원</td>
+            <td class="me">얼리버드 9만 원<br class="cmp-br" /> 정가 10만 원</td>
           </tr>
           <tr>
             <td class="item">세부 90분</td>
             <td>29만 ~ 55만 원대</td>
-            <td class="me">얼리버드 25만 원<br />정가 30만 원</td>
+            <td class="me">얼리버드 25만 원<br class="cmp-br" /> 정가 30만 원</td>
           </tr>
           <tr>
             <td class="item">진행 방식</td>
             <td>주로 비대면 서면 첨삭</td>
-            <td class="me">사전 검토 + Zoom·대면<br />요약본 1~2장·자료 제공</td>
+            <td class="me">사전 검토 + Zoom·대면<br class="cmp-br" /> 요약본 1~2장·자료 제공</td>
           </tr>
         </tbody>
       </table>
@@ -1269,7 +1275,7 @@
       <div class="step-card">
         <div class="step-num">STEP 02</div>
         <h4>사전 서면 제출 · 검토</h4>
-        <p><strong>간단</strong>은 사업계획서 없이 24시간 전 <strong>5줄 메모만</strong>,<br /><strong>세부</strong>는 48시간 전 초안·요약본 1~2장과 질문 3가지를 받아 <span class="nw">미리 검토·자료 조사를</span> 진행합니다.</p>
+        <p><strong>간단</strong>은 24시간 전 <strong>5줄 메모만</strong>,<br /><strong>세부</strong>는 48시간 전 초안·질문 3가지<br />받아 미리 검토·자료 조사합니다.</p>
         <svg class="step-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M7.5 4.5 13 10l-5.5 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
       </div>
       <div class="step-card">
