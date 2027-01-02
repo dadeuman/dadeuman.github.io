@@ -204,6 +204,8 @@
     }
     a { color: inherit; text-decoration: none; }
     .nw { white-space: nowrap; }
+    /* PC-only line break: hidden on mobile (natural wrap), shown on desktop */
+    .pc-br { display: none; }
     .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
     section[id] { scroll-margin-top: 64px; }
 
@@ -623,6 +625,8 @@
     .cmp-br { display: none; }
     @media (min-width: 901px) {
       #compare th, #compare td { white-space: nowrap; }
+      .pc-br { display: inline; }
+      .eb-cta-note { max-width: 920px; }
     }
     .table-wrap {
       overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius);
@@ -889,15 +893,15 @@
         </div>
         <div class="mock-row">
           <div class="lbl"><svg class="mock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>문제인식</div>
-          <div class="txt">막연한 트렌드 나열 대신 <b><span class="nw">대표님이 현장에서 겪은</span> <span class="nw">고객의 실제 고민</span></b><span class="nw">으로 재설계</span></div>
+          <div class="txt">막연한 트렌드 나열 대신<br class="pc-br" /> <b><span class="nw">대표님이 현장에서 겪은</span> <span class="nw">고객의 실제 고민</span></b><span class="nw">으로 재설계</span></div>
         </div>
         <div class="mock-row">
           <div class="lbl"><svg class="mock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>차별화</div>
-          <div class="txt">기존 대안의 한계를 짚고 <b class="nw">왜 이 팀이 지금 해야 하는지</b> <span class="nw">서사·수치 연결</span></div>
+          <div class="txt">기존 대안의 한계를 짚고<br class="pc-br" /> <b class="nw">왜 이 팀이 지금 해야 하는지</b> <span class="nw">서사·수치 연결</span></div>
         </div>
         <div class="mock-row">
           <div class="lbl"><svg class="mock-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>발표대비</div>
-          <div class="txt">실제 발표 심사에서 <b class="nw">자주 나오는 압박 질문</b>과 <span class="nw">방어 논리 사전 점검</span></div>
+          <div class="txt">실제 발표 심사에서 <b class="nw">자주 나오는 압박 질문</b>과<br class="pc-br" /> <span class="nw">방어 논리 사전 점검</span></div>
         </div>
       </div>
       <div class="mock-foot">
@@ -1163,7 +1167,7 @@
         <div class="eb-cd-unit"><span class="eb-cd-num" data-cd="s">00</span><span class="eb-cd-lbl">SEC</span></div>
       </div>
     </div>
-    <p class="eb-cta-note">지금 이 순간에도 경쟁 기업들은 지원사업을 준비하고 있습니다.<br />처음이시라면 도움이 필요합니다. 고민하면 늦습니다.</p>
+    <p class="eb-cta-note">지금 이 순간에도 경쟁 기업들은 지원사업을 준비하고 있습니다. 처음이시라면 도움이 필요합니다. 고민하면 늦습니다.</p>
     <div class="grid-2">
       <div class="price-card">
         <div class="price-label">PLAN 01 · 방향성 집중</div>
@@ -1322,7 +1326,7 @@
       </details>
       <details class="faq">
         <summary>발표자료 컨설팅도 가능한가요?</summary>
-        <div class="ans">네, 가능합니다.<br />사업계획서뿐 아니라 발표자료(피칭·발표 PPT)의 구조화·스토리라인·시각화까지 함께 컨설팅합니다.<br />디자인을 전공하고 제안서·IR·카탈로그를 직접 제작해 온 경험으로, AI가 뽑아 주는 발표자료가 평가위원 시각에서 핵심을 짚지 못하고 획일화된 디자인으로 성의 없고 인위적으로 보이는 문제까지 짚어 드립니다.</div>
+        <div class="ans">네, 가능합니다.<br />사업계획서뿐 아니라 발표자료(피칭·발표 PPT)의 구조화·스토리라인·시각화까지 함께 컨설팅합니다.<br />디자인을 전공하고 제안서·IR·카탈로그를 직접 제작해 온 경험으로,<br />AI가 뽑아 주는 발표자료가 평가위원 시각에서 핵심을 짚지 못하고 획일화된 디자인으로 성의 없고 인위적으로 보이는 문제까지 짚어 드립니다.</div>
       </details>
       <details class="faq">
         <summary>예창패·초창패 외에 다른 정부지원사업도 가능한가요?</summary>
